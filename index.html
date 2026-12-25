@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khocee's Christmas Gift Box</title>
+<meta name="claude:search" content="A playful Christmas gift page from Khocee. Light up a circuit tree, read a note, crack a builder's fortune cookie, then browse scholarships, grants, hackathons and free courses by All, National, International or Courses. Sticky-note style digital holiday card with faint falling Christmas icons.">
+<link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<div id="fall" aria-hidden="true"></div>
+<main>
+
+<section id="intro" class="center">
+<div class="note"><h1>Merry</h1></div>
+<div class="note yel" style="margin-top:-52px"><h1>Christmas</h1></div>
+<p class="hand" style="font-size:28px">I built you a little something 🎁</p>
+<button id="open">Open your gift</button>
+</section>
+
+<section id="card" class="note mint center" hidden>
+<h2>Solder the tree to light it up 🔧</h2>
+<svg viewBox="0 0 200 220" role="img" aria-label="Christmas tree circuit">
+<path d="M100 14 45 85h30L30 140h38L18 190h164l-50-50h38l-45-55h30Z" fill="#2f7d5b" stroke="#161616" stroke-width="4" stroke-linejoin="round"/>
+<path d="M100 190V160H70V125h55V95H92V62h8V30" fill="none" stroke="#ffd94d" stroke-width="3"/>
+<rect x="88" y="190" width="24" height="24" fill="#8a5a3b" stroke="#161616" stroke-width="3"/>
+<circle class="led" cx="70" cy="160" r="9"/><circle class="led" cx="125" cy="125" r="9"/><circle class="led" cx="92" cy="95" r="9"/><circle class="led" cx="100" cy="62" r="9"/><circle class="led" cx="100" cy="24" r="11"/>
+</svg><br>
+<button id="solder">Solder part 1 of 5</button>
+</section>
+
+<div id="gifts" hidden>
+<section class="note">
+<h2>A note from me 💌</h2>
+<div id="msg"></div>
+</section>
+
+<section class="note yel center">
+<h2>Builder's fortune cookie 🥠</h2>
+<p>One random gift at a time.</p>
+<button id="crack">Crack a cookie</button>
+<div id="fortune" aria-live="polite"></div>
+</section>
+
+<section class="note pink center flat">
+<h2>Your 2027 starter kit 🚀</h2>
+<div id="browse" role="group" aria-label="Browse"></div>
+<p style="margin:0">Pick your lane, if you want to narrow it down.</p>
+<div id="lanes" role="group" aria-label="Lanes"></div>
+<p id="status" aria-live="polite"></p>
+<div id="kit"></div>
+<button id="more" hidden>Show more</button>
+</section>
+<section class="note mint center">
+<h2>Wanna say thank you? 💛</h2>
+<p>Tell me you loved it, coz I love you too. Leave me a love message.</p>
+<form id="love">
+<label for="loveName">Your name (optional)</label>
+<input id="loveName" name="name" maxlength="80" autocomplete="name">
+<label for="loveMsg">Your love message</label>
+<textarea id="loveMsg" name="message" rows="4" maxlength="2000" required></textarea>
+<input id="loveTrap" type="checkbox" tabindex="-1" aria-hidden="true" hidden>
+<button id="loveSend">Send the love</button>
+</form>
+<p id="loveStatus" role="status"></p>
+</section>
+<p class="center">Closing times are in Lagos time. Dates and amounts change, so confirm on the official page before you apply.</p>
+</div>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script></body></html>
